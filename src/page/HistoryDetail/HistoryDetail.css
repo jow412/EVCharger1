@@ -1,0 +1,14 @@
+.detail-page {
+  height: 100vh;
+  background: #1b1b1b;
+  color: white;
+  padding: 20px;
+}
+
+.detail-box {
+  background: #6bd66b;
+  margin-top: 20px;
+  height: 80%;
+  border-radius: 10px;
+  padding: 20px;
+}

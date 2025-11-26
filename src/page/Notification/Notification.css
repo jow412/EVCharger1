@@ -1,0 +1,13 @@
+.noti-page {
+  background: #1b1b1b;
+  height: 100vh;
+  padding: 20px;
+  color: white;
+}
+
+.noti-item {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 8px;
+  background: #333;
+}
